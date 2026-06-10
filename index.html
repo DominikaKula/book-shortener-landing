@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Shortener - Extract What Matters</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Book Shortener</div>
+            <a href="#pricing" class="cta-button">Get Started</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="gradient-overlay"></div>
+        <canvas id="sparkles"></canvas>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Read Less.<br>Learn More.</h1>
+                    <p class="hero-subtitle">Transform any eBook or PDF into a concise, intelligent summary. Only the insights that matter, delivered in minutes.</p>
+                    <a href="#pricing" class="cta-button large">Start Shortening</a>
+                </div>
+                <div class="hero-illustration">
+                    <svg viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Book pages -->
+                        <rect x="150" y="80" width="200" height="280" rx="8" fill="#7B3FB8" opacity="0.3"/>
+                        <rect x="160" y="90" width="200" height="280" rx="8" fill="#5B2C91"/>
+
+                        <!-- Book cover -->
+                        <rect x="170" y="100" width="180" height="260" rx="6" fill="#A3FF12"/>
+
+                        <!-- Book details -->
+                        <rect x="190" y="130" width="140" height="8" rx="4" fill="#5B2C91" opacity="0.3"/>
+                        <rect x="190" y="150" width="100" height="6" rx="3" fill="#5B2C91" opacity="0.2"/>
+
+                        <!-- Magic sparkles -->
+                        <circle cx="380" cy="120" r="4" fill="#A3FF12"/>
+                        <circle cx="400" cy="140" r="3" fill="#C4FF5C"/>
+                        <circle cx="390" cy="165" r="2.5" fill="#A3FF12"/>
+
+                        <!-- Compressed lines (summary) -->
+                        <rect x="190" y="200" width="140" height="4" rx="2" fill="#5B2C91" opacity="0.4"/>
+                        <rect x="190" y="215" width="120" height="4" rx="2" fill="#5B2C91" opacity="0.4"/>
+                        <rect x="190" y="230" width="135" height="4" rx="2" fill="#5B2C91" opacity="0.4"/>
+                        <rect x="190" y="245" width="110" height="4" rx="2" fill="#5B2C91" opacity="0.4"/>
+
+                        <!-- Arrow indicating transformation -->
+                        <path d="M 365 240 L 390 240 L 385 235 M 390 240 L 385 245" stroke="#A3FF12" stroke-width="3" stroke-linecap="round"/>
+
+                        <!-- Summary card -->
+                        <rect x="250" y="280" width="100" height="60" rx="6" fill="white" opacity="0.9"/>
+                        <rect x="265" y="295" width="70" height="3" rx="1.5" fill="#5B2C91" opacity="0.6"/>
+                        <rect x="265" y="305" width="60" height="3" rx="1.5" fill="#5B2C91" opacity="0.5"/>
+                        <rect x="265" y="315" width="65" height="3" rx="1.5" fill="#5B2C91" opacity="0.5"/>
+                        <rect x="265" y="325" width="50" height="3" rx="1.5" fill="#5B2C91" opacity="0.5"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="10" y="6" width="28" height="36" rx="2" stroke="currentColor" stroke-width="2.5"/>
+                        <path d="M15 14H33M15 20H33M15 26H28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        <circle cx="36" cy="36" r="8" fill="currentColor"/>
+                        <path d="M34 36L36 38L38 34" stroke="#5B2C91" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3>Intelligent Extraction</h3>
+                <p>Our AI identifies key concepts, arguments, and insights from any document. No filler, no fluff—just what matters.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2.5"/>
+                        <path d="M24 14V24L32 28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M40 8L44 12L40 16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M8 32L4 28L8 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3>Minutes, Not Hours</h3>
+                <p>Get comprehensive summaries in under 5 minutes. Perfect for busy professionals, students, and lifelong learners.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="8" y="10" width="32" height="28" rx="2" stroke="currentColor" stroke-width="2.5"/>
+                        <path d="M14 18H34M14 24H34M14 30H26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        <circle cx="34" cy="34" r="10" fill="currentColor"/>
+                        <path d="M30 34L33 37L38 31" stroke="#5B2C91" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3>Structured & Actionable</h3>
+                <p>Summaries organized into clear sections with key takeaways and action items. Easy to scan, easier to remember.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2>Simple, Transparent Pricing</h2>
+            <p class="section-subtitle">Choose the plan that fits your reading habits</p>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="plan-name">Starter</div>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="amount">9</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li>10 summaries per month</li>
+                        <li>Up to 300 pages per document</li>
+                        <li>PDF & ePub support</li>
+                        <li>Email delivery</li>
+                    </ul>
+                    <button class="plan-button" onclick="openPaymentModal('Starter', 9)">Get Started</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="badge">Most Popular</div>
+                    <div class="plan-name">Professional</div>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="amount">29</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li>50 summaries per month</li>
+                        <li>Unlimited page length</li>
+                        <li>All formats supported</li>
+                        <li>Priority processing</li>
+                        <li>Export to Notion, Obsidian</li>
+                    </ul>
+                    <button class="plan-button" onclick="openPaymentModal('Professional', 29)">Get Started</button>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="plan-name">Enterprise</div>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="amount">99</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li>Unlimited summaries</li>
+                        <li>Unlimited page length</li>
+                        <li>Team collaboration</li>
+                        <li>Custom integrations</li>
+                        <li>Dedicated support</li>
+                    </ul>
+                    <button class="plan-button" onclick="openPaymentModal('Enterprise', 99)">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closePaymentModal()">&times;</button>
+            <div class="modal-header">
+                <h2>Complete Your Purchase</h2>
+                <p class="modal-plan-info">
+                    <span id="selectedPlan"></span> Plan -
+                    <span class="modal-price">$<span id="selectedPrice"></span>/month</span>
+                </p>
+            </div>
+
+            <form id="paymentForm" onsubmit="handlePayment(event)">
+                <div class="form-section">
+                    <div class="current-plan-section">
+                        <div class="current-plan-info">
+                            <span class="current-plan-label">Selected Plan:</span>
+                            <span class="current-plan-name" id="currentPlanName">Professional</span>
+                            <span class="current-plan-price">$<span id="currentPlanPrice">29</span>/mo</span>
+                        </div>
+                        <button type="button" class="change-plan-btn" onclick="togglePlanSelector()">Change Plan</button>
+                    </div>
+
+                    <div class="plan-selector-dropdown" id="planSelectorDropdown">
+                        <div class="plan-option-compact" onclick="changePlan('Starter', 9)">
+                            <div class="plan-compact-info">
+                                <span class="plan-compact-name">Starter</span>
+                                <span class="plan-compact-desc">10 summaries/month</span>
+                            </div>
+                            <span class="plan-compact-price">$9/mo</span>
+                        </div>
+                        <div class="plan-option-compact" onclick="changePlan('Professional', 29)">
+                            <div class="plan-compact-info">
+                                <span class="plan-compact-name">Professional</span>
+                                <span class="plan-compact-desc">50 summaries/month</span>
+                            </div>
+                            <span class="plan-compact-price">$29/mo</span>
+                        </div>
+                        <div class="plan-option-compact" onclick="changePlan('Enterprise', 99)">
+                            <div class="plan-compact-info">
+                                <span class="plan-compact-name">Enterprise</span>
+                                <span class="plan-compact-desc">Unlimited summaries</span>
+                            </div>
+                            <span class="plan-compact-price">$99/mo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Personal Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Payment Details</h3>
+                    <div class="form-group">
+                        <label for="cardNumber">Card Number</label>
+                        <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="expiry">Expiry Date</label>
+                            <input type="text" id="expiry" placeholder="MM/YY" maxlength="5" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" placeholder="123" maxlength="3" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Billing Address</h3>
+                    <div class="form-group">
+                        <label for="address">Street Address</label>
+                        <input type="text" id="address" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="city">City</label>
+                            <input type="text" id="city" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="zipCode">ZIP Code</label>
+                            <input type="text" id="zipCode" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="country">Country</label>
+                        <select id="country" required>
+                            <option value="">Select a country</option>
+                            <option value="US">United States</option>
+                            <option value="CA">Canada</option>
+                            <option value="GB">United Kingdom</option>
+                            <option value="AU">Australia</option>
+                            <option value="DE">Germany</option>
+                            <option value="FR">France</option>
+                            <option value="PL">Poland</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-footer">
+                    <button type="submit" class="submit-button">
+                        <span class="button-text">Complete Purchase - $<span id="finalPrice"></span>/mo</span>
+                    </button>
+                    <p class="secure-notice">🔒 Your payment information is secure and encrypted</p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">Book Shortener</div>
+                    <p>Making knowledge accessible, one summary at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="#">Features</a>
+                        <a href="#">Pricing</a>
+                        <a href="#">FAQ</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Contact</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <a href="#">Privacy</a>
+                        <a href="#">Terms</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Book Shortener. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const hero = document.getElementById('hero');
+        const gradientOverlay = document.querySelector('.gradient-overlay');
+        const canvas = document.getElementById('sparkles');
+        const ctx = canvas.getContext('2d');
+
+        // Set canvas size
+        function resizeCanvas() {
+            canvas.width = hero.offsetWidth;
+            canvas.height = hero.offsetHeight;
+        }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        let mouseX = 0;
+        let mouseY = 0;
+        let prevMouseX = 0;
+        let prevMouseY = 0;
+        let isHovering = false;
+        let sparkles = [];
+
+        class Sparkle {
+            constructor(x, y, vx, vy, forceStar = false) {
+                this.x = x;
+                this.y = y;
+                this.vx = vx;
+                this.vy = vy;
+                this.life = 1;
+                this.decay = Math.random() * 0.02 + 0.01;
+                this.size = Math.random() * 4 + 2;
+                this.rotation = Math.random() * Math.PI * 2;
+                this.rotationSpeed = (Math.random() - 0.5) * 0.15;
+
+                const colors = ['#A3FF12', '#C4FF5C', '#8AE600', '#7B3FB8', '#FFFFFF', '#FFD700', '#FF69B4', '#00CED1'];
+                this.color = colors[Math.floor(Math.random() * colors.length)];
+                this.isStar = forceStar || Math.random() > 0.2; // 80% stars
+                this.spikes = Math.random() > 0.5 ? 5 : 4; // 4 or 5 pointed stars
+            }
+
+            update() {
+                this.x += this.vx;
+                this.y += this.vy;
+                this.life -= this.decay;
+                this.vy += 0.1; // gravity
+                this.rotation += this.rotationSpeed;
+            }
+
+            drawStar(x, y, size) {
+                const outerRadius = size;
+                const innerRadius = size * 0.4;
+
+                ctx.beginPath();
+                for (let i = 0; i < this.spikes * 2; i++) {
+                    const radius = i % 2 === 0 ? outerRadius : innerRadius;
+                    const angle = (Math.PI * i) / this.spikes + this.rotation - Math.PI / 2;
+                    const px = x + Math.cos(angle) * radius;
+                    const py = y + Math.sin(angle) * radius;
+
+                    if (i === 0) {
+                        ctx.moveTo(px, py);
+                    } else {
+                        ctx.lineTo(px, py);
+                    }
+                }
+                ctx.closePath();
+                ctx.fill();
+            }
+
+            draw() {
+                ctx.save();
+                ctx.globalAlpha = this.life;
+                ctx.fillStyle = this.color;
+                ctx.shadowBlur = 20;
+                ctx.shadowColor = this.color;
+
+                if (this.isStar) {
+                    this.drawStar(this.x, this.y, this.size);
+                } else {
+                    // Draw small circle sparkle
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.size * 0.6, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+
+                ctx.restore();
+            }
+        }
+
+        hero.addEventListener('mousemove', (e) => {
+            const rect = hero.getBoundingClientRect();
+            prevMouseX = mouseX;
+            prevMouseY = mouseY;
+            mouseX = e.clientX - rect.left;
+            mouseY = e.clientY - rect.top;
+
+            const x = (mouseX / rect.width) * 100;
+            const y = (mouseY / rect.height) * 100;
+
+            // Calculate velocity for comet direction
+            const dx = mouseX - prevMouseX;
+            const dy = mouseY - prevMouseY;
+            const angle = Math.atan2(dy, dx);
+
+            gradientOverlay.style.setProperty('--mouse-x', `${x}%`);
+            gradientOverlay.style.setProperty('--mouse-y', `${y}%`);
+            gradientOverlay.style.setProperty('--angle', `${angle}rad`);
+
+            // Create sparkles
+            if (isHovering && (Math.abs(dx) > 2 || Math.abs(dy) > 2)) {
+                // Regular trail sparkles
+                for (let i = 0; i < 3; i++) {
+                    const offsetX = (Math.random() - 0.5) * 30;
+                    const offsetY = (Math.random() - 0.5) * 30;
+                    const vx = (Math.random() - 0.5) * 2 - dx * 0.1;
+                    const vy = (Math.random() - 0.5) * 2 - dy * 0.1;
+                    sparkles.push(new Sparkle(mouseX + offsetX, mouseY + offsetY, vx, vy));
+                }
+
+                // Add extra star particles occasionally
+                if (Math.random() > 0.7) {
+                    for (let i = 0; i < 2; i++) {
+                        const offsetX = (Math.random() - 0.5) * 50;
+                        const offsetY = (Math.random() - 0.5) * 50;
+                        const vx = (Math.random() - 0.5) * 3 - dx * 0.05;
+                        const vy = (Math.random() - 0.5) * 3 - dy * 0.05;
+                        sparkles.push(new Sparkle(mouseX + offsetX, mouseY + offsetY, vx, vy, true));
+                    }
+                }
+            }
+        });
+
+        hero.addEventListener('mouseenter', () => {
+            gradientOverlay.classList.add('active');
+            isHovering = true;
+        });
+
+        hero.addEventListener('mouseleave', () => {
+            gradientOverlay.classList.remove('active');
+            isHovering = false;
+        });
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            // Update and draw sparkles
+            sparkles = sparkles.filter(sparkle => {
+                sparkle.update();
+                sparkle.draw();
+                return sparkle.life > 0;
+            });
+
+            requestAnimationFrame(animate);
+        }
+
+        animate();
+
+        // Payment Modal Functions
+        function openPaymentModal(planName, price) {
+            document.getElementById('selectedPlan').textContent = planName;
+            document.getElementById('selectedPrice').textContent = price;
+            document.getElementById('finalPrice').textContent = price;
+            document.getElementById('currentPlanName').textContent = planName;
+            document.getElementById('currentPlanPrice').textContent = price;
+            document.getElementById('paymentModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+
+            // Close dropdown if open
+            document.getElementById('planSelectorDropdown').classList.remove('open');
+        }
+
+        function togglePlanSelector() {
+            const dropdown = document.getElementById('planSelectorDropdown');
+            dropdown.classList.toggle('open');
+        }
+
+        function changePlan(planName, price) {
+            // Update all plan displays
+            document.getElementById('selectedPlan').textContent = planName;
+            document.getElementById('selectedPrice').textContent = price;
+            document.getElementById('finalPrice').textContent = price;
+            document.getElementById('currentPlanName').textContent = planName;
+            document.getElementById('currentPlanPrice').textContent = price;
+
+            // Close dropdown
+            document.getElementById('planSelectorDropdown').classList.remove('open');
+        }
+
+        function closePaymentModal() {
+            document.getElementById('paymentModal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+            document.getElementById('paymentForm').reset();
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('paymentModal').addEventListener('click', (e) => {
+            if (e.target.id === 'paymentModal') {
+                closePaymentModal();
+            }
+        });
+
+        // Form validation and formatting
+        document.getElementById('cardNumber').addEventListener('input', (e) => {
+            let value = e.target.value.replace(/\s/g, '');
+            let formattedValue = value.match(/.{1,4}/g)?.join(' ') || value;
+            e.target.value = formattedValue;
+        });
+
+        document.getElementById('expiry').addEventListener('input', (e) => {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length >= 2) {
+                value = value.slice(0, 2) + '/' + value.slice(2, 4);
+            }
+            e.target.value = value;
+        });
+
+        document.getElementById('cvv').addEventListener('input', (e) => {
+            e.target.value = e.target.value.replace(/\D/g, '');
+        });
+
+        function handlePayment(e) {
+            e.preventDefault();
+
+            // Simulate payment processing
+            const submitButton = e.target.querySelector('.submit-button');
+            const buttonText = submitButton.querySelector('.button-text');
+            const originalText = buttonText.textContent;
+
+            submitButton.disabled = true;
+            buttonText.textContent = 'Processing...';
+
+            setTimeout(() => {
+                buttonText.textContent = '✓ Payment Successful!';
+                submitButton.style.backgroundColor = '#8AE600';
+
+                setTimeout(() => {
+                    closePaymentModal();
+                    alert('Thank you for your purchase! Welcome to Book Shortener.');
+                    submitButton.disabled = false;
+                    buttonText.textContent = originalText;
+                    submitButton.style.backgroundColor = '';
+                }, 2000);
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
